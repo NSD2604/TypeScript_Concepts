@@ -1,0 +1,3 @@
+create Header Component which should take two input values:
+1 image which receive Object as Value which contain src and alt property
+it should also send jsx as Happy Deepawali to children

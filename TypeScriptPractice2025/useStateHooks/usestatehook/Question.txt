@@ -1,0 +1,3 @@
+Create ui with form which takes student_Name Marks Result and Add button 
+create a list and Once you click on Add button a details should be addded 
+to the list and u must give delete button once you click on delete button the item should be deleted from the list.

@@ -1,0 +1,2 @@
+Create a Component called StudentDeatils which can store values like name  class marks result.
+pass these details as a props from app.js
